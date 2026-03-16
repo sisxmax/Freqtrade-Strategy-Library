@@ -1,0 +1,20 @@
+{
+  "AVAX/USDT:USDT": {
+    "leverage_level": 1,
+    "adx_threshold": 20,
+    "atr_mult": 3,
+    "risk_ratio": 2.5,
+    "trend_filter_enabled": true,
+    "vwap_cross_window": 4,
+    "timeframe": "1h"
+  },
+  "STX/USDT:USDT": {
+    "leverage_level": 1,
+    "adx_threshold": 20,
+    "atr_mult": 2.5,
+    "risk_ratio": 3,
+    "trend_filter_enabled": false,
+    "vwap_cross_window": 5,
+    "timeframe": "1h"
+  }
+}

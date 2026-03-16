@@ -1,0 +1,22 @@
+{
+  "ICP/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 2.5,
+    "risk_ratio": 1.5,
+    "rsi_macd_rolling_window": 6,
+    "rsi_threshold": 50,
+    "willr_rolling_window": 15,
+    "willr_threshold": 45,
+    "timeframe": "1h"
+  },
+  "ARB/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 2,
+    "risk_ratio": 1.5,
+    "rsi_macd_rolling_window": 6,
+    "rsi_threshold": 55,
+    "willr_rolling_window": 10,
+    "willr_threshold": 40,
+    "timeframe": "1h"
+  }
+}

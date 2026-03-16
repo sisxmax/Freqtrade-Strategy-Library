@@ -1,0 +1,26 @@
+{
+  "NEAR/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 3,
+    "macd_rolling_window": 13,
+    "risk_ratio": 2.5,
+    "wma_rolling_window": 6,
+    "timeframe": "1h"
+  },
+  "AVAX/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 3,
+    "macd_rolling_window": 13,
+    "risk_ratio": 3,
+    "wma_rolling_window": 6,
+    "timeframe": "1h"
+  },
+  "ICP/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 2.5,
+    "macd_rolling_window": 10,
+    "risk_ratio": 3,
+    "wma_rolling_window": 4,
+    "timeframe": "1h"
+  }
+}

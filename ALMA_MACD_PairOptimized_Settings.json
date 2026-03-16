@@ -1,0 +1,24 @@
+{
+  "WIF/USDT:USDT": {
+    "leverage_level": 1,
+    "alma_cross_window": 15,
+    "alma_offset": 0.75,
+    "alma_sigma": 15,
+    "alma_window": 200,
+    "atr_mult": 1.5,
+    "macd_cross_window": 15,
+    "risk_ratio": 3,
+    "timeframe": "1h"
+  },
+  "BCH/USDT:USDT": {
+    "leverage_level": 1,
+    "alma_cross_window": 5,
+    "alma_offset": 0.75,
+    "alma_sigma": 20,
+    "alma_window": 100,
+    "atr_mult": 3,
+    "macd_cross_window": 15,
+    "risk_ratio": 2.5,
+    "timeframe": "1h"
+  }
+}

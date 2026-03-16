@@ -1,0 +1,32 @@
+{
+  "ADA/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 3,
+    "chop_threshold": 45,
+    "momentum_threshold": 0,
+    "risk_ratio": 2,
+    "supertrend_length": 14,
+    "supertrend_multiplier": 4,
+    "timeframe": "1h"
+  },
+  "NEAR/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 2.5,
+    "chop_threshold": 45,
+    "momentum_threshold": 0.1,
+    "risk_ratio": 2.5,
+    "supertrend_length": 11,
+    "supertrend_multiplier": 4,
+    "timeframe": "1h"
+  },
+  "LTC/USDT:USDT": {
+    "leverage_level": 1,
+    "atr_mult": 2.5,
+    "chop_threshold": 50,
+    "momentum_threshold": 0.1,
+    "risk_ratio": 3,
+    "supertrend_length": 10,
+    "supertrend_multiplier": 3,
+    "timeframe": "1h"
+  }
+}
